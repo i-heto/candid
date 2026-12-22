@@ -1,0 +1,162 @@
+[
+ {
+  "url": "https://candid.cc.cd/",
+  "status": 200,
+  "path": "index.html",
+  "bytes": 4515,
+  "sha256": "6d83b2c07a1934a400aab8ce654de5eba8f6a19d41df6f388ce507a8db1cb9b5",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/og.png",
+  "status": 200,
+  "path": "og.png",
+  "bytes": 14176,
+  "sha256": "5026470e7b9472d666f6a47f4a75073051e7e4b38877f98d360ea943b55dd624",
+  "content_type": "image/png",
+  "cache": "REVALIDATED",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/icon.svg",
+  "status": 200,
+  "path": "icon.svg",
+  "bytes": 467,
+  "sha256": "827eb05539d71accc313d519c363e26bf91fbad0db0a0b952be4456b493c92aa",
+  "content_type": "image/svg+xml",
+  "cache": "REVALIDATED",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/icon-192.png",
+  "status": 200,
+  "path": "icon-192.png",
+  "bytes": 9374,
+  "sha256": "ef5365574e49fccf8de056d3d3193947ce3d29c25da250e87a5061ccb82215ad",
+  "content_type": "image/png",
+  "cache": "REVALIDATED",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/styles.css?v=17",
+  "status": 200,
+  "path": "styles.css",
+  "bytes": 18462,
+  "sha256": "fd8eabeb6d380e13e41b7c148043a0621972b73b3c76f9f794e6fbad4acea7df",
+  "content_type": "text/css",
+  "cache": "REVALIDATED",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/login",
+  "status": 200,
+  "path": "login/index.html",
+  "bytes": 3393,
+  "sha256": "04ca00b3fb83129ce0216b4a4932d628b3ea3b9649cb776ccab716ae420ba273",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/signup",
+  "status": 200,
+  "path": "signup/index.html",
+  "bytes": 3884,
+  "sha256": "6270b5f71a1717a4fd4fc571f97707494a91a847904c840fdfbd52316f953e90",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/feed",
+  "status": 200,
+  "path": "feed/index.html",
+  "bytes": 3864,
+  "sha256": "4180afaf5e0d553ad6ca1b88fe0a786f1ff7e0ec7c71ddc9b8ba9b14bf934b12",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/nada",
+  "status": 200,
+  "path": "nada/index.html",
+  "bytes": 3860,
+  "sha256": "85cd2928cf9a308af1aeb8ffc7cd9eb122a462ff8652936de4575cbb0e137a62",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/nada/19",
+  "status": 200,
+  "path": "nada/19/index.html",
+  "bytes": 5318,
+  "sha256": "2028c4e252bc5ea35e57953bfdbc11f446b5d199044001e06efa6da33ad3167a",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/terms",
+  "status": 200,
+  "path": "terms/index.html",
+  "bytes": 4318,
+  "sha256": "080202ef7863cba41b157f6bef98ef168239dd8d50f05ac298f895e7bcd8a366",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/privacy",
+  "status": 200,
+  "path": "privacy/index.html",
+  "bytes": 4865,
+  "sha256": "4f926c91d656807e65492d4a93e44a93f09d41136f10317984aa0b81e77a7c79",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/app.js?v=14",
+  "status": 200,
+  "path": "app.js",
+  "bytes": 6442,
+  "sha256": "517b0ff65a9201f268bedc5d594d4ee4bf53c654a5b7007d3f3179fc6bc23697",
+  "content_type": "application/javascript",
+  "cache": "REVALIDATED",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/forgot",
+  "status": 200,
+  "path": "forgot/index.html",
+  "bytes": 3181,
+  "sha256": "4008d339d52a206c5127bc99fd046811cb775ea01a102de991750dc772924b59",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://candid.cc.cd/login?next=%2Fnada%2F19",
+  "status": 200,
+  "path": "login/index.html",
+  "bytes": 3401,
+  "sha256": "92eb9a435465cc45b2a8fd8ec9770e63a8a052ab33345fff882a241c6b3174a5",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": "login/index.html"
+ },
+ {
+  "url": "https://candid.cc.cd/signup?next=%2Fnada%2F19",
+  "status": 200,
+  "path": "signup/index.html",
+  "bytes": 3892,
+  "sha256": "a2cedffd1254959af52b246790fe0d1d33d53b9bce8ecf48b62185d426d999a6",
+  "content_type": "text/html",
+  "cache": "DYNAMIC",
+  "duplicate_of": "signup/index.html"
+ }
+]
